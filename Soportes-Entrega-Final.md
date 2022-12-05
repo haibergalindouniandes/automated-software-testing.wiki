@@ -11,4 +11,5 @@
 ## Video Presentación De La Estrategia De Pruebas
 
 [Video Estrategia de pruebas Final](https://uniandes-my.sharepoint.com/:v:/g/personal/h_galindos_uniandes_edu_co/EW76dM-WmY1HqB-Hj4onW7QBYIkVSLQYXUHA0DdejmNnbw?e=HPgFa0)
+
 Nota: El video lo pueden visualizar usuarios de los andes 
