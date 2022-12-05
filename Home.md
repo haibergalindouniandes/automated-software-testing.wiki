@@ -102,6 +102,7 @@ Este proyecto permite realizar pruebas de regresión visual, la cual consiste en
 |3.42|
 |5.22|
 
+***
 
 # Soportes De La Entrega Final
 
