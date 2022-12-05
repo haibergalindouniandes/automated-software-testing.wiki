@@ -8,5 +8,5 @@
 
 [EstrategiaPruebasFinal_AutomatizacionSoftware.docx](https://github.com/haibergalindouniandes/automated-software-testing/files/10150215/EstrategiaPruebasFinal_AutomatizacionSoftware.docx)
 
-## Presentación De La Estrategia De Pruebas
+## Video Presentación De La Estrategia De Pruebas
 
