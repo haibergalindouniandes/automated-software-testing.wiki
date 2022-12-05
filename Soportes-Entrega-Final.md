@@ -13,4 +13,3 @@
 [Video Estrategia de pruebas Final](https://uniandes-my.sharepoint.com/:v:/g/personal/h_galindos_uniandes_edu_co/EW76dM-WmY1HqB-Hj4onW7QBYIkVSLQYXUHA0DdejmNnbw?e=HPgFa0)
 
 Nota: El video lo pueden visualizar usuarios con cuenta de correo electronico de la Universidad de los Andes
-No fue posible subirlo a youTube por el tamano del archivo. 
